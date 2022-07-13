@@ -13,10 +13,11 @@ public class MintPK : MonoBehaviour
     public string account = "0x7259E32e35cf880aEACfbD412E7F4Baa8606e04c";
     public string to = "0x7259E32e35cf880aEACfbD412E7F4Baa8606e04c";
     public string cid = "QmXjWjjMU8r39UCEZ8483aNedwNRFRLvvV9kwq1GpCgthj";
+    public string type = "721";
 
     async public void MintButtonPK()
     {
-        CreateMintModel.Response nftResponse = await EVM.CreateMint(chain, network, account, to, cid);
+        CreateMintModel.Response nftResponse = await EVM.CreateMint(chain, network, account, to, cid, type);
         if (nftResponse != null)
         {
             Debug.Log("CID: " + nftResponse.cid);
