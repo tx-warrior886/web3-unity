@@ -124,7 +124,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 2090303264410817348}
         m_TargetAssemblyTypeName: MintWeb3Wallet1155, Assembly-CSharp
-        m_MethodName: MintNFT1155
+        m_MethodName: MintNft1155
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
