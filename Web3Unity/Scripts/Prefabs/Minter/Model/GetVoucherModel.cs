@@ -1,4 +1,5 @@
 using System;
+using System.Numerics;
 
 namespace Models
 {
@@ -8,8 +9,9 @@ namespace Models
         public class GetVoucher721Response
         {
             public int minPrice;
-            public string uri;
+            public string tokenId;
             public string signer;
+            public string receiver;
             public string signature;
         }
   
@@ -18,10 +20,11 @@ namespace Models
         {
             public int minPrice;
             public string tokenId;
+            public int amount;
             public ulong nonce;
             public string signer;
+            public string receiver;
             public string signature;
-            public string amount;
         }
     }
 }
