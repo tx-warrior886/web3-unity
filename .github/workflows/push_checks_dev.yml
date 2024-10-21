@@ -1,0 +1,21 @@
+name: Post Push Checks and Commits
+
+on:
+  push:
+    branches: [ dev ]
+
+jobs:
+  sync_dependencies:
+    name: Sync Dependencies 🔄
+    uses: ChainSafe/web3.unity/.github/workflows/sync_dependencies.yaml@main
+    secrets: inherit
+  duplicate_samples:
+    name: Duplicate Samples 🪞
+    uses: ChainSafe/web3.unity/.github/workflows/duplicate_samples.yaml@main
+    needs: [ sync_dependencies ]
+    secrets: inherit
+  unity_tests:
+    name: Unity Tests 🧪
+    uses: ChainSafe/web3.unity/.github/workflows/unity_tests.yml@main
+    needs: [ sync_dependencies ]
+    secrets: inherit
